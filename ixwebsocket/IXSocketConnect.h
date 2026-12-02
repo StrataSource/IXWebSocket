@@ -25,8 +25,6 @@ namespace ix
         static void configure(socket_t sockfd);
 
     private:
-        static int connectToAddress(const struct addrinfo* address,
-                                    std::string& errMsg,
-                                    const CancellationRequest& isCancellationRequested);
+        static int startConnect(const struct addrinfo* address, std::string& errMsg);
     };
 } // namespace ix
